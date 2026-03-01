@@ -1,0 +1,6 @@
+*.raddbg_project
+*.4coder
+*.exe
+*.rdi
+*.pdb
+*.txt
